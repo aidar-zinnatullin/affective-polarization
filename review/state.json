@@ -33,9 +33,9 @@
       ],
       "screen": {
         "decision": "exclude",
-        "reason": "Measurement-focused validation study; it does not test an empirical antecedent or causal/process link of affective polarization."
+        "reason": "Measurement-focused validation of affective polarization, not an empirical antecedent with a causal direction or process."
       },
-      "screen_hash": "c4827d71628340e1f44226e68beefd46b2a4545a395e6821d8880cc97b018aed",
+      "screen_hash": "ba97928d7e2d396de57e91dfc1184b3bc2e88f3e1121c702c822e372b7c11f04",
       "sjr": [
         "Q1",
         "2025"
@@ -43,7 +43,8 @@
     },
     "W4410138662": {
       "aliases": [
-        "W4410138662"
+        "W4410138662",
+        "W4412921950"
       ],
       "first_seen": "2026-11-21",
       "meta": {
@@ -321,7 +322,7 @@
         "authors": [
           "Martin Abel",
           "Andrea Robbett",
-          "Daniel F. Stone"
+          "Daniel Stone"
         ],
         "date": "2025-09-09",
         "doi": "10.3368/jhr.1124-13970r2",
@@ -1125,9 +1126,9 @@
       ],
       "screen": {
         "decision": "exclude",
-        "reason": "Measurement-only paper introducing WEDO; no explicit causal antecedent of affective polarization."
+        "reason": "Measurement-focused paper introducing a new scale; no clear empirical antecedent or causal process for affective polarization."
       },
-      "screen_hash": "42c8d2238b1fab9b0a2dcf9263a0ed19c781ede88a2fd2375a9aabbc33153a31",
+      "screen_hash": "8279ac0ec3b8109a2bb9a9818a73c7ef72ec0a1d1233b8fb31a121017c1fca8a",
       "sjr": [
         "Q1",
         "2025"
@@ -1242,6 +1243,24 @@
           "population": "U.S. adults and county/postal-code-level U.S. communities; includes representative survey respondents, MTurk participants, and county-level public datasets",
           "reason": "Empirical article testing whether social network density predicts lower partisan animosity, with both associative and experimental evidence and an explicit mechanism (projected unity).",
           "sample_size": "Study 1: 612 recruited / 540 analyzed; Study 2: 481 recruited / 449 analyzed; Study 3: 1,863 participants from 1,602 postal codes plus 79,819 county-level cases; additional pilot samples and replications reported",
+          "supported": false
+        },
+        {
+          "countries": [
+            "United States"
+          ],
+          "design": "Experimental",
+          "driver": "Identity and group processes",
+          "eligibility": "include",
+          "factor": "Social network density / focused network density",
+          "finding": "Across correlational, experimental, and community-level analyses, denser social networks were generally associated with greater openness and warmth toward political opponents, with effects often operating indirectly through projected unity. The experimental manipulation did not produce a significant total effect on animosity, but it did generate significant indirect effects. Some warmth results were mixed at the individual level, whereas openness was more robust.",
+          "hypothesis": "Denser social networks increase projected unity and thereby reduce partisan animosity toward political opponents.",
+          "instruments": "Social network density from tie interconnections among close others; unity scales adapted from Identification with all Humanity and identity fusion; partisan animosity via warmth and openness toward political opponents/feeling thermometers",
+          "locators": "driver P14, outcome P20, design P71",
+          "outcome": "Vertical",
+          "population": "US adults; representative survey and MTurk experimental samples, plus county/postal-code community analyses",
+          "reason": "Journal article examining social network density as an antecedent of partisan animosity, with explicit causal/process claims and survey/experimental evidence in US samples.",
+          "sample_size": "Study 1: 540; Study 2: 449; Study 3: 1,863 participants across 1,602 postal codes; county-level replication: 79,819 participants across 154 counties; pilot samples also reported",
           "supported": false
         }
       ],
@@ -1625,16 +1644,16 @@
         "design": "Experimental",
         "driver": "Psychological factors",
         "eligibility": "include",
-        "factor": "Zero-sum asymmetry in perceived political trade-offs",
-        "finding": "Across five studies, zero-sum asymmetry was a robust positive correlate of affective polarization and outperformed overall zero-sum endorsement; in two experiments, asymmetry-inducing framing increased expressed affective polarization, though some component measures were mixed or marginal.",
-        "hypothesis": "Zero-sum asymmetry would positively predict affective polarization, and asymmetry-inducing framing would increase affective polarization relative to cooperative framing.",
-        "instruments": "8-item zero-sum beliefs scale adapted from Roberts and Davidai; zero-sum asymmetry computed from ingroup-gain vs outgroup-gain endorsements; affective polarization measured by feeling thermometer, social distance, trust, and composite indices",
-        "locators": "driver P3, outcome P37, finding P99",
-        "outcome": "Both",
-        "population": "U.S. adults/registered residents recruited via Prolific; separate liberal, conservative, and ideologically diverse samples",
-        "reason": "This empirical article tests an explicit causal and correlational relationship between zero-sum asymmetry in political conflict perceptions and affective polarization, using three cross-sectional correlational studies and two experiments. It reports article-level evidence that asymmetry predicts affective polarization and that experimentally inducing asymmetry increases affective polarization in the short term.",
-        "sample_size": "Studies 1-5: 150, 200, 142, 400, 491 (analysis samples varied slightly)",
-        "supported": false
+        "factor": "Zero-sum asymmetry in perceptions of political trade-offs",
+        "finding": "Across five studies, zero-sum asymmetry was consistently positively associated with affective polarization and was more predictive than overall zero-sum endorsement. In the experiments, asymmetry-inducing framing increased the composite affective polarization measure, though individual indicators were mixed or marginal in some cases.",
+        "hypothesis": "Greater zero-sum asymmetry would predict higher affective polarization, and asymmetry-inducing framing would increase affective polarization relative to cooperative framing.",
+        "instruments": "8-item zero-sum beliefs scale adapted from Roberts & Davidai (2022); zero-sum asymmetry computed from ingroup-gain vs outgroup-gain endorsements. Affective polarization measured with feeling thermometer, social distance, trust items, and a composite in Studies 4–5.",
+        "locators": "driver P19, outcome P37, design P62, finding P99",
+        "outcome": "Horizontal",
+        "population": "U.S. adults recruited via Prolific; separate liberal/conservative and ideologically diverse samples",
+        "reason": "Empirical article tests a causal process linking political zero-sum asymmetry to affective polarization across correlational and experimental studies. The strongest design is experimental (Studies 4–5), and the outcome is measured as affect toward political opponents/fellow partisans, i.e., horizontal affective polarization. It also reports mixed/null results for some subcomponents and related democratic outcomes, but the central relationship is clear.",
+        "sample_size": "Studies 1-5: 150, 200, 142, 400, 491 (complete-case Ns vary in analyses)",
+        "supported": true
       },
       "aliases": [
         "W7112282207"
@@ -1675,41 +1694,41 @@
           "design": "Experimental",
           "driver": "Psychological factors",
           "eligibility": "include",
-          "factor": "Zero-sum asymmetry in political conflict perceptions",
-          "finding": "Across five studies, greater zero-sum asymmetry was consistently associated with higher affective polarization and, in some samples, stronger civic efficacy, democratic commitment, and participation. Experimental framing that heightened asymmetry increased affective polarization in Studies 4 and 5, though some individual measures were null or mixed.",
-          "hypothesis": "Zero-sum asymmetry would predict affective polarization, and an asymmetry-inducing framing would increase affective polarization relative to cooperative/non-zero-sum framing.",
-          "instruments": "Zero-sum beliefs scale adapted from Roberts & Davidai (2022); out-party animosity feeling thermometer; affective polarization thermometer/social-distance composite; civic efficacy scale; democratic commitment item/scale; political participation items; manipulation checks",
-          "locators": "driver P19, outcome P37, finding P108",
+          "factor": "Zero-sum asymmetry in political conflict representations",
+          "finding": "Across five U.S. studies, zero-sum asymmetry was a robust positive correlate of affective polarization and was stronger than overall zero-sum endorsement. In two experiments, asymmetry-inducing framing increased composite affective polarization, although some component measures were mixed or only marginal, and overall zero-sum endorsement shifted little.",
+          "hypothesis": "Greater zero-sum asymmetry would predict higher affective polarization; experimentally inducing asymmetric (vs cooperative/non-zero-sum) political framings would increase affective polarization.",
+          "instruments": "Zero-sum beliefs/asymmetry scale adapted from Roberts & Davidai (2022); affective polarization measured via feeling thermometer, social distance, trust, and composite difference scores; civic efficacy, democratic commitment, political participation",
+          "locators": "driver P3, outcome P37, design P19, finding P99",
           "outcome": "Both",
-          "population": "U.S. adults, mostly Prolific participants; ideological subsamples including liberals and conservatives",
-          "reason": "Empirical journal article testing a causal/process claim about a political belief (zero-sum asymmetry) predicting and experimentally shifting affective polarization. Includes correlational and experimental evidence, with explicit directional process and journal-style reporting.",
-          "sample_size": "Studies 1-5: 150, 200, 142, 400, 491 (total described n=1383 across studies)",
-          "supported": false
+          "population": "U.S. adults recruited via Prolific; one study also included Massachusetts residents and ideologically diverse/conservative U.S. samples",
+          "reason": "Empirical journal article with a clear causal/associational test of zero-sum asymmetry as an antecedent of affective polarization. It reports three correlational studies and two experiments, with explicit directional effects on polarization. English-language journal article; not qualitative-only or consequence-only.",
+          "sample_size": "Studies 1-5: 150, 200, 142, 400, 491 (total across studies 1,383; complete-case Ns vary in analyses)",
+          "supported": true
         },
         {
           "countries": [
             "United States"
           ],
-          "design": "Other",
+          "design": "Cross-sectional associative",
           "driver": "Psychological factors",
           "eligibility": "include",
-          "factor": "Zero-sum asymmetry in political conflict framing (directional, one-sided trade-off beliefs).",
-          "finding": "Across five studies, greater zero-sum asymmetry was consistently associated with higher affective polarization, while overall zero-sum endorsement was weak or inconsistent. In two experiments, asymmetry-inducing framing increased affective polarization short term, though component effects were mixed and some individual indicators were null or marginal.",
-          "hypothesis": "Zero-sum asymmetry would predict affective polarization more strongly than overall zero-sum endorsement, and asymmetry-inducing framing would increase affective polarization.",
-          "instruments": "Zero-sum beliefs scale adapted from Roberts & Davidai (2022), including ingroup-gain and outgroup-gain items; affective polarization measured with feeling thermometer, social distance, trust, and composite indices; civic efficacy, democratic commitment, and participation measures.",
-          "locators": "driver P19, outcome P37, design P19, finding P108",
-          "outcome": "Both",
-          "population": "U.S. adults recruited via Prolific; separate samples including Massachusetts residents, ideologically diverse U.S. residents, conservative U.S. participants, and U.S. adults in two experiments.",
-          "reason": "Article-level empirical study with explicit causal and associative tests of zero-sum asymmetry predicting affective polarization; includes cross-sectional correlational studies and two experiments in English-language journal article format.",
-          "sample_size": "Study 1: 150; Study 2: 200; Study 3: 142; Study 4: 400; Study 5: 491",
-          "supported": true
+          "factor": "Zero-sum asymmetry in political conflict framing",
+          "finding": "Across five U.S. studies, greater zero-sum asymmetry was associated with higher affective polarization, while overall zero-sum endorsement was weaker and inconsistent. In two experiments, asymmetry-inducing framing increased short-term affective polarization on composite measures, with some null or mixed effects on individual components.",
+          "hypothesis": "Greater zero-sum asymmetry would predict higher affective polarization; experimentally inducing asymmetry would increase affective polarization.",
+          "instruments": "8-item zero-sum beliefs scale adapted from Roberts and Davidai (2022); zero-sum asymmetry computed from ingroup-gain vs outgroup-gain endorsements; affective polarization via feeling thermometer, social distance, trust, and composite measures",
+          "locators": "driver P3, outcome P37, design P19",
+          "outcome": "Vertical",
+          "population": "U.S. adults/Prolific participants; ideologically diverse and conservative subsamples",
+          "reason": "Empirical journal article with an explicit causal claim/process: zero-sum asymmetry predicted affective polarization in correlational studies and experimentally induced asymmetry increased affective polarization. The target outcome is identified and measured at the partisan level, with clear assignment mechanisms in the experiments.",
+          "sample_size": "Studies 1-5: 150, 200, 142, 400, 491 (complete-case Ns vary in analyses)",
+          "supported": false
         }
       ],
       "screen": {
         "decision": "advance",
-        "reason": "Correlational and experimental studies report zero-sum asymmetry as a directional antecedent that reliably predicts heightened partisan animosity/affective polarization."
+        "reason": "Empirical multi-study article with correlational and experimental evidence linking zero-sum asymmetry to affective polarization; clear causal/process claim and English journal abstract."
       },
-      "screen_hash": "519fe5bf42ceaa87a5d5f128d53eb49c78b42bcd7155ce53912aaac32fcb716b",
+      "screen_hash": "ef951ffe2f4de8cd8e807b75e264bbcd6b39a7e895bf72fbbd0dea10c0590b7a",
       "sjr": [
         "Q1",
         "2025"
@@ -1835,9 +1854,9 @@
       ],
       "screen": {
         "decision": "exclude",
-        "reason": "Consequence-focused study on emissions; affective polarization is treated as the predictor rather than being examined as an antecedent."
+        "reason": "Consequence-only study: affective polarization is used as an antecedent to power plant emissions, not as an outcome or causal process relevant to its empirical antecedents."
       },
-      "screen_hash": "ca24036eef6a6a25ee6fc8b4589a7a568685f4819071dd7026d0ea0b6cb6e5e3",
+      "screen_hash": "964013f1a69bf8920321cd5f57849591edcc8a3571da9903ca3b288b9dd9f50a",
       "sjr": [
         "Q1",
         "2025"
@@ -1877,9 +1896,9 @@
       ],
       "screen": {
         "decision": "advance",
-        "reason": "Empirical reanalysis with large survey datasets shows expectancy and value predict interpersonal liking, offering a clear process for affective polarization."
+        "reason": "Empirical reanalysis with clear causal process: expectancy-value model predicts interpersonal liking from political views; likely relevant antecedent of affective polarization."
       },
-      "screen_hash": "a520d035625979d73f87e3aa5a765869b449036e95ceac0fe6d865c4a7f65188",
+      "screen_hash": "dd9aa85b7b2b92d9142113e2362bc9ecd3294a59478adcfcdace12bde5bf365c",
       "sjr": [
         "Q1",
         "2025"
@@ -2415,9 +2434,16 @@
         "type": "article",
         "xml": false
       },
+      "model": "gpt-5.4-mini-2026-03-17",
+      "protocol": "1.0",
       "queries": [
         "Negative partisanship"
       ],
+      "screen": {
+        "decision": "advance",
+        "reason": "Experimental study with an explicit causal claim: exogenous anger increases partisan schadenfreude, so it is a plausible empirical antecedent of affective polarization."
+      },
+      "screen_hash": "908f993e835e149125f1ce440cc18adc15bae5f847711f48afad7cbf90cb3ffb",
       "sjr": [
         "Q1",
         "2025"
@@ -2660,7 +2686,7 @@
           "Mina Cikara"
         ],
         "date": "2026-02-27",
-        "doi": "10.31234/osf.io/hx97a_v1",
+        "doi": "10.31234/osf.io/hx97a_v4",
         "id": "W7131778291",
         "issn": [],
         "journal": "PsyArXiv (OSF Preprints)",
@@ -3339,7 +3365,7 @@
           "Wataru Onishi"
         ],
         "date": "2026-01-01",
-        "doi": "10.17605/osf.io/hn8fs",
+        "doi": "",
         "id": "W7151878268",
         "issn": [],
         "journal": "",
@@ -3350,7 +3376,7 @@
         "type": "preprint",
         "xml": false
       },
-      "possible_duplicate": "W7152512860",
+      "possible_duplicate": "W7154485339",
       "queries": [
         "Primary",
         "Negative partisanship"
@@ -3403,7 +3429,7 @@
         "type": "study-registration",
         "xml": false
       },
-      "possible_duplicate": "W7151878268",
+      "possible_duplicate": "W7154485339",
       "queries": [
         "Primary",
         "Negative partisanship"
@@ -3470,7 +3496,7 @@
         "type": "study-registration",
         "xml": false
       },
-      "possible_duplicate": "W7152512860",
+      "possible_duplicate": "W7151878268",
       "queries": [
         "Primary",
         "Negative partisanship"
@@ -3801,9 +3827,9 @@
       ],
       "screen": {
         "decision": "exclude",
-        "reason": "Theory/commentary only; no empirical antecedent study with an explicit causal direction or process."
+        "reason": "Theory/commentary piece with no empirical antecedent study or causal/process design; not a journal report of affective polarization antecedents."
       },
-      "screen_hash": "d6fce60db7e0da5abd3962b461bdecc5ec0fb8565836508640fe2dcd8d6afd60",
+      "screen_hash": "15e35fe7b199388e59bcb38f019d36e0a7d603c783c93e2a5c1f3239e1f15e39",
       "sjr": [
         "Q1",
         "2025"
@@ -3844,9 +3870,9 @@
       ],
       "screen": {
         "decision": "advance",
-        "reason": "Longitudinal RI-CLPM study with an explicit antecedent-to-outcome direction: social identity threat predicted later increases in affective polarisation."
+        "reason": "Longitudinal RI-CLPM study reports a cross-lagged effect where social identity threat predicts later increases in affective polarisation."
       },
-      "screen_hash": "f24d90109308e9e46aebcbaf46daae779ee0f48515304d07bc7b95eb101427b2",
+      "screen_hash": "8da814dcf979921f8a9ec79f1c86111230119913aa99660a78700673366df297",
       "sjr": [
         "Q1",
         "2025"
@@ -4234,9 +4260,9 @@
       ],
       "screen": {
         "decision": "exclude",
-        "reason": "Opinion paper/review with no primary empirical antecedent on affective polarization; the mention is theoretical only."
+        "reason": "Opinion/theory paper with no empirical antecedent study of affective polarization; the abstract only discusses prior findings and recommendations."
       },
-      "screen_hash": "8b4be74eb767c312f363b9627ee66e1c65c32c4e5c6f96c80c586b3cb01f59d8",
+      "screen_hash": "a2a5d688d8546b53f8fa0db10f7cb6a7661741b73972af383fbcf5e6b46035fb",
       "sjr": [
         "Q1",
         "2025"
@@ -5377,7 +5403,7 @@
           "Elke U. Weber"
         ],
         "date": "2026-06-29",
-        "doi": "10.31234/osf.io/8j7n2_v1",
+        "doi": "10.31234/osf.io/8j7n2",
         "id": "W7167252423",
         "issn": [],
         "journal": "PsyArXiv (OSF Preprints)",
@@ -5410,7 +5436,7 @@
         "issn": [
           "2331-8422"
         ],
-        "journal": "arXiv (Cornell University)",
+        "journal": "arXiv",
         "language": "en",
         "retracted": false,
         "source_type": "repository",
@@ -5576,9 +5602,9 @@
       ],
       "screen": {
         "decision": "exclude",
-        "reason": "Theory-only philosophical discussion; no empirical antecedent or causal/process evidence for affective polarization."
+        "reason": "Theory-only/philosophical piece with no empirical antecedent or causal test of affective polarization."
       },
-      "screen_hash": "c558d5df72674f11ea48a9ffcbc08e885fd13a631b89aec4377ff15dd22a4c03",
+      "screen_hash": "f3a3b2cc5ba33ec4a7ad368f7db5898a708b7ad77ac0520ce94401334b5d1ca9",
       "sjr": [
         "Q1",
         "2025"
@@ -6046,7 +6072,7 @@
       "meta": {
         "authors": [
           "Jennifer Larson",
-          "Janet Lewis"
+          "Janet I. Lewis"
         ],
         "date": "2026-07-28",
         "doi": "10.7910/dvn/rahsvm",
@@ -6060,9 +6086,16 @@
         "type": "dataset",
         "xml": false
       },
+      "model": "gpt-5.4-mini-2026-03-17",
+      "protocol": "1.0",
       "queries": [
         "Partisan animosity"
-      ]
+      ],
+      "screen": {
+        "decision": "exclude",
+        "reason": "Not an empirical antecedent of affective polarization; it studies attitude change toward refugees in Uganda, not partisan animosity or polarization."
+      },
+      "screen_hash": "c58c6ad562f1d524bda013722f74caf45fe980c49f95f0016c5b6496a6affc51"
     },
     "W7171626263": {
       "aliases": [
@@ -6122,6 +6155,7 @@
       "aliases": [
         "W7171780955"
       ],
+      "document_hash": "f30b1e5651c950109e72c1cb8f7999c83d0dbbbddd624f4bb5d2a775d3e2b656",
       "first_seen": "2026-11-21",
       "meta": {
         "authors": [
@@ -6144,9 +6178,17 @@
         "type": "article",
         "xml": true
       },
+      "model": "gpt-5.4-mini-2026-03-17",
+      "protocol": "1.0",
       "queries": [
         "Partisan animosity"
       ],
+      "readings": [],
+      "screen": {
+        "decision": "advance",
+        "reason": "Cross-sectional survey study with a clear antecedent-outcome link: perceived threats predict social distance toward political opponents (outgroup animosity)."
+      },
+      "screen_hash": "fbd871bfdca3006f2a4ebc0adf03580e57d379018879ad990271a75dacc2a36b",
       "sjr": [
         "Q1",
         "2025"
@@ -6331,7 +6373,7 @@
         "type": "preprint",
         "xml": false
       },
-      "possible_duplicate": "W7201847037",
+      "possible_duplicate": "W7171972745",
       "queries": [
         "Primary",
         "Partisan animosity"
@@ -6360,7 +6402,7 @@
         "type": "preprint",
         "xml": true
       },
-      "possible_duplicate": "W7201843758",
+      "possible_duplicate": "W7171972745",
       "queries": [
         "Primary",
         "Partisan animosity"
@@ -6887,9 +6929,9 @@
       "retrieval": "Full-text identity needs verification",
       "screen": {
         "decision": "advance",
-        "reason": "Study tests a clear causal process (meta-humanization → moral emotions → affective polarization and related attitudes) with multiple studies, so it is relevant for full-text review."
+        "reason": "Empirical multi-study article with an explicit process model (meta-humanization -> moral emotions -> affective polarization/conciliation); suitable for full-text review."
       },
-      "screen_hash": "be1fbfaabda17f2f3ef5c15d0b9f78d7ddb7adfe30b1aa03d3f7f0fa95d9e135",
+      "screen_hash": "e9adfcb0ae1b37f5e0a753f4b39f319502ebb1ed3ec750702dc78002f8af91b8",
       "sjr": [
         "Q1",
         "2025"
@@ -7115,24 +7157,6 @@
       ]
     },
     "W7220429136": {
-      "adjudication": {
-        "countries": [
-          "United States"
-        ],
-        "design": "Cross-sectional associative",
-        "driver": "Identity and group processes",
-        "eligibility": "include",
-        "factor": "Political heterogeneity of church congregation / out-partisan proportion at church",
-        "finding": "Across two cross-sectional studies, church political heterogeneity was associated with affective polarization in a non-linear way: politically balanced congregations showed the lowest affective polarization, whereas churches with very low or very high out-partisan shares showed higher affective polarization. In Study 1, the linear association with affective polarization was null and attendance was only marginal; exploratory quadratic analyses suggested a U-shape. In Study 2, the linear negative association and quadratic effect were both significant across models, with two-lines tests supporting a robust U-shaped pattern for the new measure and at least partial support for feeling thermometers.",
-        "hypothesis": "Greater exposure to out-partisans at church would predict lower affective polarization, with Study 2 also testing a non-linear (U-shaped) relationship.",
-        "instruments": "Study 1: feeling thermometers for Democrats/Republicans and 4-item social distance scale; Study 2: Campos & Federico new affective polarization measure plus feeling thermometer measure. Predictor was self-reported proportion/percentage of out-partisans at church; church attendance frequency also measured.",
-        "locators": "driver P16, outcome P21, design P106, finding P97",
-        "outcome": "Both",
-        "population": "American Christians",
-        "reason": "Empirical journal article in English with an explicit tested relationship between church political heterogeneity (out-partisan proportion/percentage at church) and affective polarization among American Christians. The strongest evidence is cross-sectional regression with exploratory quadratic/two-lines analyses showing a non-linear association, alongside null or marginal linear effects in Study 1.",
-        "sample_size": "Study 1 sample size not reported in supplied text; Study 2 final sample size 497",
-        "supported": true
-      },
       "aliases": [
         "W7220429136"
       ],
@@ -7171,16 +7195,16 @@
           "design": "Cross-sectional associative",
           "driver": "Identity and group processes",
           "eligibility": "include",
-          "factor": "Political composition of church / out-partisan contact at church; secondary factor: church attendance frequency.",
-          "finding": "Across two cross-sectional studies, the linear association between church out-partisan proportion and affective polarization was weak in Study 1 but became robust in Study 2, where more balanced churches predicted lower affective polarization. The relationship was non-linear: affective polarization was lowest in politically balanced churches and higher at very low or very high out-party shares. Church attendance frequency showed only marginal or model-dependent negative associations, becoming significant in some exploratory or simplified models. Social distance showed clearer negative associations with out-partisan church composition than affective polarization in Study 1, and exploratory analyses in Study 2 linked higher out-party shares with greater social isolation and political concealment at church.",
-          "hypothesis": "More out-partisans in one's church and more frequent attendance would be associated with lower affective polarization; Study 2 also tested a non-linear U-shaped relation with lowest polarization at moderate out-party percentages.",
-          "instruments": "Study 1: feeling thermometers for Democrats and Republicans (difference score) and 4-item social distance scale. Study 2: Campos & Federico \"New Measure\" of affective polarization plus feeling thermometers; predictor was perceived percent out-partisans in church. Both studies used self-reported church attendance / church composition and regression models with covariates.",
-          "locators": "outcome P21, finding P109",
+          "factor": "Political heterogeneity / out-partisan presence within church congregations and church attendance frequency",
+          "finding": "Across two cross-sectional studies, church political composition showed a robust non-linear association with affective polarization: balanced churches were associated with the lowest affective polarization, while politically homogeneous churches on either side were associated with higher affective polarization. Linear associations were weak or null in Study 1 for affective polarization, but social distance was lower with more out-partisans; Study 2 found significant linear and quadratic effects for both affective polarization measures. Church attendance was only marginally or conditionally associated with lower affective polarization, depending on model specification.",
+          "hypothesis": "Greater out-partisan presence at church and more frequent attendance would be associated with lower affective polarization and social distance; Study 2 also tested a non-linear U-shaped pattern.",
+          "instruments": "Feeling thermometers (Study 1 and Study 2); Campos & Federico 'New Measure' of affective polarization (Study 2); social distance scale (Study 1); self-reported church out-party proportion/percentage; church attendance frequency",
+          "locators": "driver P16, outcome P21, design P106, finding P109",
           "outcome": "Both",
-          "population": "American Christians",
-          "reason": "Empirical journal article with explicit hypotheses and cross-sectional regression analyses examining whether church attendance frequency and political composition of churches predict affective polarization among American Christians. The target outcome is clear, the direction is antecedent-to-outcome, and the paper reports significant associations and null/mixed results.",
-          "sample_size": "Study 1 sample size unreported in provided text; Study 2 final sample size = 497",
-          "supported": false
+          "population": "American Christians surveyed online via Prolific",
+          "reason": "Empirical article in an English-language journal report examining whether church attendance and church political composition predict affective polarization among American Christians; it reports explicit hypotheses and correlational regression analyses with clear directional expectations. It is cross-sectional, not causal, so the association design is retained.",
+          "sample_size": "Study 1: not fully reported in provided text; Study 2: 497 after exclusions",
+          "supported": true
         },
         {
           "countries": [
@@ -7189,23 +7213,23 @@
           "design": "Cross-sectional associative",
           "driver": "Identity and group processes",
           "eligibility": "include",
-          "factor": "Political makeup of church congregation / out-party proportion at church",
-          "finding": "Across two cross-sectional studies, the linear association between out-party presence at church and affective polarization was mixed: Study 1 found no significant linear effect, but exploratory quadratic analyses suggested lowest polarization in politically balanced churches; Study 2 found robust significant linear and quadratic effects on both affective polarization measures, with lowest polarization at moderate out-party percentages. Church attendance frequency was weaker and inconsistent, becoming significant in some follow-up models but not in the preregistered specifications.",
-          "hypothesis": "Greater out-partisan presence at church would predict lower affective polarization, with a possible non-linear (U-shaped) pattern; more frequent attendance was also expected to relate to lower polarization.",
-          "instruments": "Feeling thermometers; Campos & Federico 'New Measure' of affective polarization; social distance scale; self-reported church out-party proportion/percentage; church attendance frequency",
-          "locators": "driver P16, outcome P21, design P106, finding P109",
+          "factor": "Church political heterogeneity / proportion of out-partisans at church (with church attendance frequency as a secondary predictor).",
+          "finding": "Study 1 found no linear association between out-party proportion and affective polarization, but lower social distance; attendance was marginally negative. Exploratory analyses suggested a non-linear pattern. Study 2 found robust linear and quadratic associations: affective polarization was lowest in politically balanced churches and higher in churches with very low or very high out-party shares. Attendance showed weaker and inconsistent negative associations depending on model specification.",
+          "hypothesis": "Greater exposure to out-partisans at church and more frequent church attendance would be associated with lower affective polarization; Study 2 additionally tested a non-linear (U-shaped) pattern.",
+          "instruments": "Feeling thermometers for Democrats/Republicans; Campos & Federico 'New Measure' of affective polarization; social distance scale; self-reported church out-party proportion / percentage and church attendance frequency.",
+          "locators": "driver P16, outcome P21, design P106, finding P100",
           "outcome": "Both",
-          "population": "American Christians who attend church; Prolific samples in two studies",
-          "reason": "Empirical, English-language journal article with explicit correlational and exploratory causal-process framing. It examines a political heterogeneity/contact antecedent of affective polarization in U.S. churches, with clear outcome measures and regression-based tests.",
-          "sample_size": "Study 1 and Study 2 (Study 2 final N=497 after exclusions; Study 1 sample size not reported in supplied text)",
+          "population": "American Christians sampled via Prolific; Study 1 N=270, Study 2 N=497 (final samples after exclusions).",
+          "reason": "Journal article with two pre-registered cross-sectional survey studies of American Christians. It tests an explicit predictive relationship between church attendance / church political heterogeneity and affective polarization, with measured outcomes and reported associations (including non-linear patterns).",
+          "sample_size": "Study 1: 270; Study 2: 497",
           "supported": true
         }
       ],
       "screen": {
         "decision": "advance",
-        "reason": "Empirical, pre-registered studies examine whether church attendance and congregation out-partisan composition predict affective polarization in American Christians."
+        "reason": "Empirical association with affective polarization in two pre-registered studies; likely relevant full text."
       },
-      "screen_hash": "5fd8cc6befe43c7d821f35e1eac75e04180dc6d1f69a9da6713e401fff703d38",
+      "screen_hash": "d60306387eb39c2fcc723294f4b9dc993fe2998b4f973a3eb3d274fd1a5abcc5",
       "sjr": [
         "Q1",
         "2025"
@@ -7376,9 +7400,9 @@
       ],
       "screen": {
         "decision": "advance",
-        "reason": "Observational social-media study with a clear process claim: noun and generic party labels predict higher partisan prejudice in comments."
+        "reason": "Observational social-media study with an explicit causal process: noun/generic labels are proposed to increase perceived entitativity and are associated with higher partisan-prejudice comments."
       },
-      "screen_hash": "64499a8186b8718158089572822bc183a7eb55e0b6520912b7ab345c42381606",
+      "screen_hash": "ff4eeedd85731dfcffba86395373e09b2cc2e27b7a1f54da8874692c3474fc1b",
       "sjr": [
         "Q1",
         "2025"
@@ -7424,7 +7448,7 @@
         "issn": [
           "2331-8422"
         ],
-        "journal": "arXiv (Cornell University)",
+        "journal": "arXiv",
         "language": "en",
         "retracted": false,
         "source_type": "repository",
@@ -7629,7 +7653,7 @@
       "meta": {
         "authors": [
           "Andreas Flache",
-          "Alla Loseva",
+          "Alla А. Loseva",
           "Yade Rotte"
         ],
         "date": "2026-01-01",
@@ -7930,23 +7954,106 @@
         "2025"
       ]
     },
+    "W7237194703": {
+      "aliases": [
+        "W7237194703"
+      ],
+      "document_hash": "1c060736998f4ca1e2a315f52d5425c66ff1e88a717d84b90a38c2b953c46bbb",
+      "first_seen": "2026-12-02",
+      "meta": {
+        "authors": [
+          "Thea Gregersen",
+          "Ida Vikøren Andersen",
+          "Ingvild Firman Fjellså",
+          "Gisle Andersen"
+        ],
+        "date": "2026-11-01",
+        "doi": "10.1016/j.jenvp.2026.103287",
+        "id": "W7237194703",
+        "issn": [
+          "0272-4944",
+          "1522-9610"
+        ],
+        "journal": "Journal of Environmental Psychology",
+        "language": "en",
+        "retracted": false,
+        "source_type": "journal",
+        "title": "A mixed method study of affective polarization and stereotypes around climate policy opinions",
+        "type": "article",
+        "xml": true
+      },
+      "model": "gpt-5.4-mini-2026-03-17",
+      "protocol": "1.0",
+      "queries": [
+        "Primary"
+      ],
+      "readings": [
+        {
+          "countries": [
+            "Norway",
+            "Canada",
+            "United States"
+          ],
+          "design": "Cross-sectional associative",
+          "driver": "Unclear",
+          "eligibility": "exclude",
+          "factor": "Climate policy opinion, climate worry, climate anger, and political self-confidence as correlates of affective distance/social distancing; qualitative stereotypes around climate policy adversaries.",
+          "finding": "In the cross-sectional survey, affective distance was higher among respondents with stronger policy opinions at either pole, with a clear U-shaped association for climate worry and a positive association with political self-confidence; anger was not significant for affective distance but was related to social distancing. The interview study identified recurring negative stereotypes of both pro-policy and anti-policy groups, suggesting surface-level affective polarization that rarely translated into everyday social avoidance.",
+          "hypothesis": "Study 1 expected affective distance/social distancing to be associated with own policy opinions, climate worry, climate anger, and political self-confidence; Study 2 explored stereotypes of climate policy supporters/opponents.",
+          "instruments": "Feeling thermometers, social distance items, survey measures of climate policy opinion, climate worry, climate anger, political self-confidence; semi-structured interviews",
+          "locators": "",
+          "outcome": "Both",
+          "population": "Norwegian adults in a web survey; interview informants recruited from survey respondents",
+          "reason": "Excluded because the paper is primarily a mixed-methods study of affective polarization and stereotypes, but it does not provide a clear empirical antecedent with a distinct causal or associative design for the stereotype component, and part of the qualitative component is not eligible under the review rules. The quantitative study is cross-sectional and mainly documents correlates rather than a causal process. Additionally, the paper includes a qualitative study, which is excluded by the instructions.",
+          "sample_size": "Survey N=2,699 (analysis N≈1,889–2,124 depending on model); interviews N=26 (final interviewed sample 26)",
+          "supported": false
+        },
+        {
+          "countries": [
+            "Norway"
+          ],
+          "design": "Cross-sectional associative",
+          "driver": "Psychological factors",
+          "eligibility": "exclude",
+          "factor": "Climate worry (also policy opinion, anger, and political self-confidence were tested)",
+          "finding": "Study 1 found affective distance was higher among respondents with stronger policy opinions, extreme levels of climate worry, and higher political self-confidence, but anger was not a significant predictor. Social distancing was rarer and was predicted mainly by climate worry and anger at political inaction. Study 2 found stereotypes of climate-policy supporters and opponents, but this qualitative evidence does not establish an eligible antecedent process.",
+          "hypothesis": "The authors expected stronger affective distance and social distancing among people with stronger climate-policy views, higher or lower climate worry, climate anger, and higher political self-confidence.",
+          "instruments": "Study 1 used feeling thermometers for affective distance, social distance items, climate worry, climate anger, political self-confidence, policy opinion, and demographics; Study 2 used semi-structured interviews",
+          "locators": "",
+          "outcome": "Both",
+          "population": "Adult Norwegian public aged 18-75",
+          "reason": "Excluded because the article is a mixed-method study and the qualitative component is not eligible for empirical antecedents in the required sense. The quantitative study reports associations, but the source text explicitly labels the design as cross-sectional and does not establish an explicit causal direction/process beyond correlational predictors. It also includes mixed methods with a qualitative-only stereotype analysis that cannot serve as the primary empirical antecedent test under the screening rules.",
+          "sample_size": "Study 1 final analytic sample N=2,699; Study 2 interview sample N=26",
+          "supported": false
+        }
+      ],
+      "screen": {
+        "decision": "advance",
+        "reason": "Journal mixed-method survey study with an explicit predictive relationship: climate worry and policy opinions are analyzed as antecedents of affective polarization, though the abstract is mostly associative and the causal direction is limited."
+      },
+      "screen_hash": "825e10b04980de803618116dc6eeca1df279caf21fcaea8ba507c9c2a753575e",
+      "sjr": [
+        "Q1",
+        "2025"
+      ]
+    },
     "W7237195035": {
       "adjudication": {
         "countries": [
           "United States"
         ],
         "design": "Experimental",
-        "driver": "Institutional factors",
+        "driver": "Identity and group processes",
         "eligibility": "include",
-        "factor": "Vicarious elite contact paired with bipartisan legislative cooperation/success versus failure",
-        "finding": "Positive contact plus successful bipartisan legislation robustly reduced AP; negative contact plus successful legislation produced mixed but often similar AP reductions; negative contact plus unsuccessful legislation did not reduce AP in between-subjects tests and had cautionary within-subject effects that may partly reflect time trends. None of the treatments reduced ADS, likely due to floor effects.",
-        "hypothesis": "Positive and successful vicarious bipartisan cooperation was expected to reduce AP and ADS; negative-but-successful cooperation was also expected to reduce both, while negative-and-unsuccessful cooperation was expected to show no reduction.",
-        "instruments": "Feeling thermometers toward Democrats and Republicans (AP index = in-party minus out-party); 2-item Anti-Democratic Spite index on 6-point Likert scale, normalized 0-1",
-        "locators": "driver P5, outcome P53, design P9, finding P86, finding P94",
+        "factor": "Vicarious elite contact with bipartisan legislative cooperation/success",
+        "finding": "The strongest evidence comes from the positive-contact/successful-cooperation condition, which reduced AP relative to control; negative-contact/successful-cooperation also reduced AP in within-subject analyses and marginally/partially in between-subjects analyses, while negative-contact/unsuccessful-cooperation showed no clear between-subjects reduction and may partly reflect a general time trend. Treatments did not reduce anti-democratic spite.",
+        "hypothesis": "Positive and successful vicarious cooperation on legislation reduces AP; negative but successful cooperation reduces AP; negative and unsuccessful cooperation does not reduce AP.",
+        "instruments": "YouGov pre-registered survey experiment; AP measured with 0-100 feeling thermometers toward Democrats and Republicans, operationalized as in-party minus out-party thermometer score; ADS measured with a 2-item index",
+        "locators": "driver P5, outcome P53, design P9, finding P86",
         "outcome": "Both",
-        "population": "US adults, Republicans and Democrats including independent leaners",
-        "reason": "Empirical pre-registered survey experiment in English journal article tests whether vicarious elite contact and bipartisan legislative success reduce affective polarization, with explicit causal hypotheses and outcome measures. The strongest design is an experiment with pre/post AP measurement; it also examines ADS but finds null effects there.",
-        "sample_size": "N=1675 final analytic sample (N=2000 recruited; 325 pure independents excluded)",
+        "population": "Adult Republicans and Democrats (including independent leaners)",
+        "reason": "Experimental article testing whether vicarious elite contact and bipartisan legislative success reduce affective polarization in a US adult sample; the paper reports AP as the main outcome and includes both between- and within-subject evidence, though independent effects of contact and outcome are not fully isolated.",
+        "sample_size": "1675",
         "supported": true
       },
       "aliases": [
@@ -7958,7 +8065,7 @@
         "authors": [
           "James Steur",
           "Jair A. Moreira",
-          "ALEENA KHAN"
+          "Aleena Khan"
         ],
         "date": "2026-11-01",
         "doi": "10.1111/ssqu.70217",
@@ -7988,15 +8095,15 @@
           "design": "Experimental",
           "driver": "Institutional factors",
           "eligibility": "include",
-          "factor": "Exposure to vicarious elite contact combined with bipartisan legislative success/failure",
-          "finding": "The strongest evidence shows that positive contact paired with successful bipartisan legislation reduces affective polarization, mainly by increasing out-party warmth. Negative contact with successful cooperation yields similar within-person AP reductions but weaker/borderline between-group evidence, while negative contact with unsuccessful cooperation shows mixed/null between-group results and may reflect general time trends. Treatments did not reduce anti-democratic spite.",
-          "hypothesis": "Positive and successful vicarious cooperation on legislation reduces AP and ADS; negative but successful cooperation reduces AP/ADS; negative and unsuccessful cooperation does not reduce AP/ADS",
-          "instruments": "Pre-treatment and post-treatment affective polarization measured with feeling thermometers toward Democrats and Republicans; ADS measured with a two-item index; pre-registered survey experiment with four vignette conditions",
-          "locators": "driver P7, outcome P53, design P9, finding P63, finding P81",
+          "factor": "Vicarious elite contact paired with bipartisan legislative passage (successful cooperation vs unsuccessful; positive vs negative contact)",
+          "finding": "The experiment found that positive contact plus successful bipartisan legislation robustly reduced affective polarization, and negative contact plus successful legislation also reduced AP in within-subject analyses but less consistently between subjects. Unsuccessful cooperation did not clearly reduce AP beyond a general time trend. Treatments did not reduce anti-democratic spite, likely due to floor effects.",
+          "hypothesis": "Positive or negative vicarious elite cooperation with successful bipartisan legislation will reduce AP; successful cooperation may also reduce ADS.",
+          "instruments": "Feeling thermometers toward Democrats and Republicans; AP coded as in-party minus out-party thermometer difference; two-item anti-democratic spite index",
+          "locators": "driver P7, outcome P53, design P9, finding P10",
           "outcome": "Both",
-          "population": "Adult Democrats and Republicans (including independent leaners) in a YouGov sample",
-          "reason": "Empirical journal article in English testing whether vicarious elite contact and bipartisan legislative success reduce affective polarization and anti-democratic spite using a pre-registered survey experiment. It includes an explicit causal design and reports effects on AP; ADS is also measured, though null.",
-          "sample_size": "N = 1675 final analytic sample (2000 recruited; 325 pure independents excluded)",
+          "population": "Adult Republicans and Democrats (including independent leaners) in a YouGov sample",
+          "reason": "Empirical journal article in English using a pre-registered survey experiment to test whether vicarious elite contact and bipartisan legislative success reduce affective polarization; explicit causal direction is present. The paper also measures anti-democratic spite, but the clearest eligible outcome is affective polarization.",
+          "sample_size": "1675",
           "supported": true
         },
         {
@@ -8006,37 +8113,193 @@
           "design": "Experimental",
           "driver": "Identity and group processes",
           "eligibility": "include",
-          "factor": "Vicarious elite contact paired with bipartisan legislative success (vs. negative/unsuccessful or control)",
-          "finding": "The experiment found that positive contact with successful legislation significantly reduced AP, and negative contact with successful legislation also reduced AP in within-subject analyses; unsuccessful cooperation did not reduce AP reliably. Effects appeared to operate mainly through increased out-party warmth. Treatments did not reduce anti-democratic spite.",
-          "hypothesis": "Positive and successful vicarious bipartisan cooperation reduces AP; negative but successful cooperation may also reduce AP; unsuccessful cooperation should not reduce AP. Similar hypotheses were posed for ADS.",
-          "instruments": "Pre- and post-treatment feeling thermometers toward Democrats and Republicans; AP coded as in-party minus out-party thermometer difference; two-item anti-democratic spite index",
-          "locators": "driver P5, outcome P53, design P9, finding P10",
-          "outcome": "Both",
-          "population": "US adults (Republicans and Democrats, including leaners) recruited by YouGov",
-          "reason": "Experimental journal article testing whether vicarious elite contact and bipartisan legislative success reduce affective polarization; includes a clear causal design and measured AP as the main outcome. It also measures anti-democratic spite, but the paper’s primary included outcome for this review is AP.",
-          "sample_size": "1675",
-          "supported": true
+          "factor": "Vicarious elite contact with bipartisan legislative success (positive vs negative contact; passed vs failed legislation)",
+          "finding": "The strongest evidence for reducing AP came from positive contact paired with successful bipartisan legislation; negative contact with successful legislation also reduced AP within subjects but was weaker and mixed between subjects. Unsuccessful cooperation did not clearly reduce AP between subjects, and none of the treatments reduced ADS.",
+          "hypothesis": "Positive or negative vicarious elite cooperation on legislation would reduce AP; successful cooperation was expected to matter most, while ADS was expected to fall in some conditions.",
+          "instruments": "AP measured with feeling thermometers toward Democrats and Republicans; ADS measured with a two-item index on a six-point Likert scale",
+          "locators": "driver P5, outcome P53, design P9",
+          "outcome": "Vertical",
+          "population": "Adult Democrats and Republicans (including independent leaners) in a YouGov online sample",
+          "reason": "Empirical pre-registered survey experiment testing whether vicarious elite contact and bipartisan legislative success reduce affective polarization; includes an explicit causal manipulation and reports AP outcomes. It is journal-formatted and in English.",
+          "sample_size": "N=1675 analyzed; 2000 collected",
+          "supported": false
         }
       ],
       "screen": {
         "decision": "advance",
-        "reason": "Pre-registered survey experiment with explicit causal manipulation of elite contact and bipartisan legislation on affective polarization; appropriate empirical antecedent despite mixed results."
+        "reason": "Pre-registered survey experiment tests an explicit treatment process (vicarious elite contact plus bipartisan legislation) and reports a causal effect on affective polarization."
       },
-      "screen_hash": "d7309004cc6611951efdce2b012c32c08bea00cf8fdaa4cc739d28a94bc6dcfe",
+      "screen_hash": "815444a8551d205293f6022c97993f7bd2e89d37f31fbaacc6c2d7ef642efcdd",
       "sjr": [
         "Q1",
         "2025"
       ]
+    },
+    "W7239859456": {
+      "aliases": [
+        "W7239859456"
+      ],
+      "first_seen": "2026-12-02",
+      "meta": {
+        "authors": [
+          "Frederik Hjorth",
+          "Daniel J. Hopkins",
+          "Gall Olle Sigler"
+        ],
+        "date": "2026-11-26",
+        "doi": "10.1017/9781009687461",
+        "id": "W7239859456",
+        "issn": [],
+        "journal": "Cambridge University Press eBooks",
+        "language": "en",
+        "retracted": false,
+        "source_type": "ebook platform",
+        "title": "American Exceptionalism? Nationalization and Polarization in Fifteen Democracies",
+        "type": "book",
+        "xml": true
+      },
+      "queries": [
+        "Primary"
+      ]
+    },
+    "W7240138275": {
+      "aliases": [
+        "W7240138275"
+      ],
+      "first_seen": "2026-12-02",
+      "meta": {
+        "authors": [
+          "Clara Kübler"
+        ],
+        "date": "2026-09-01",
+        "doi": "",
+        "id": "W7240138275",
+        "issn": [],
+        "journal": "UEA Digital Repository (University of East Anglia)",
+        "language": "en",
+        "retracted": false,
+        "source_type": "repository",
+        "title": "Anyone But Them: The Role of Negative Partisanship in Climate Policy Support in the UK",
+        "type": "dissertation",
+        "xml": true
+      },
+      "queries": [
+        "Negative partisanship"
+      ]
+    },
+    "W7240241561": {
+      "aliases": [
+        "W7240241561"
+      ],
+      "first_seen": "2026-12-02",
+      "meta": {
+        "authors": [
+          "João Areal"
+        ],
+        "date": "2026-11-27",
+        "doi": "10.1016/j.electstud.2026.103199",
+        "id": "W7240241561",
+        "issn": [
+          "0261-3794",
+          "1873-6890"
+        ],
+        "journal": "Electoral Studies",
+        "language": "en",
+        "retracted": false,
+        "source_type": "journal",
+        "title": "Many ways to hate: varieties of negative partisanship and their correlates",
+        "type": "article",
+        "xml": false
+      },
+      "model": "gpt-5.4-mini-2026-03-17",
+      "protocol": "1.0",
+      "queries": [
+        "Primary",
+        "Negative partisanship"
+      ],
+      "screen": {
+        "decision": "advance",
+        "reason": "Empirical cross-national survey study with an explicit associative design on negative partisanship and affective polarization; likely relevant full text."
+      },
+      "screen_hash": "972432e7aede895ba9222225ecfb9ff5cccf099e40e3652ab6dac2a41e9653ca",
+      "sjr": [
+        "Q1",
+        "2025"
+      ]
+    },
+    "W7240928559": {
+      "aliases": [
+        "W7240928559"
+      ],
+      "first_seen": "2026-12-02",
+      "meta": {
+        "authors": [
+          "José Caetano de Mattos"
+        ],
+        "date": "2026-11-29",
+        "doi": "10.5281/zenodo.24657940",
+        "id": "W7240928559",
+        "issn": [],
+        "journal": "Zenodo (CERN European Organization for Nuclear Research)",
+        "language": "en",
+        "retracted": false,
+        "source_type": "repository",
+        "title": "TAUGHT TO HATE — The Manufactured Enemy — How Political Hatred Is Taught to Win Power, Why the Good Are Its Preferred Targets, and How a Free People Unlearns It",
+        "type": "preprint",
+        "xml": true
+      },
+      "queries": [
+        "Primary",
+        "Negative partisanship"
+      ]
+    },
+    "W7241599338": {
+      "aliases": [
+        "W7241599338"
+      ],
+      "first_seen": "2026-12-02",
+      "meta": {
+        "authors": [
+          "Joseph Griffiths",
+          "Gabriela M. Jiga‐Boy"
+        ],
+        "date": "2026-10-22",
+        "doi": "10.17605/osf.io/pduw3",
+        "id": "W7241599338",
+        "issn": [],
+        "journal": "Open Science Framework",
+        "language": "en",
+        "retracted": false,
+        "source_type": "repository",
+        "title": "Social Sorting and Norm Misperceptions (EU Identities)",
+        "type": "study-registration",
+        "xml": false
+      },
+      "model": "gpt-5.4-mini-2026-03-17",
+      "protocol": "1.0",
+      "queries": [
+        "Primary"
+      ],
+      "screen": {
+        "decision": "uncertain",
+        "reason": "Abstract is a study proposal with planned hypotheses, not empirical results; it is unclear whether it reports completed data on antecedents of affective polarization."
+      },
+      "screen_hash": "f10b23003168047e2a11045ebd69bd7d9dfbbb8bf8125a8e3fec564b7e103eb9"
     }
   },
   "briefs": {
     "Identity and group processes": {
-      "date": "2026-11-22",
-      "signature": "03c055c28e25926e4e6b193052576cc31d3dcb627163f87481f6f42fb222422f",
-      "text": "W7207833964 supports the baseline note by showing that the strength and salience of partisan identity are associated with more frequent political conflict, and that this spillover into household and relationship conflict is conditional rather than uniform—especially stronger when affective polarization is high. [W7207833964] The record also complicates any simple emphasis on issue agreement by finding that political identity dissimilarity is a stronger and more consistent correlate of marital conflict than value differences, which have only limited, domain-specific associations. [W7207833964] Because the study is cross-sectional, its results remain correlational and do not identify a causal effect of partisan identity or network composition; they are consistent with, but do not prove, the baseline claim about identity-linked social processes. [W7207833964]"
+      "date": "2026-12-02",
+      "signature": "567f3f46610e87fd600585869f4621802e6ce9e9c10fc2c3e6509d5ad6f1559a",
+      "text": "These records support the baseline note that social network composition matters, but the pattern is not uniformly linear: out-party presence in churches was associated with lower affective polarization at moderate levels in one study, while another found no linear effect and only exploratory quadratic evidence; church attendance itself was weaker and inconsistent. [W7220429136] The records also qualify the baseline by showing that cross-group contact may depend on prior partisan attachment or identity structure: marital conflict was most strongly tied to political identity dissimilarity, with spillover into broader conflict mainly when affective polarization was high. [W7207833964] Both studies are cross-sectional and associative, so they support correlational links between partisan identity/network composition and conflict or polarization, but they do not establish causal effects of cross-party contact. [W7220429136, W7207833964]"
+    },
+    "Institutional factors": {
+      "date": "2026-12-02",
+      "signature": "f0451938c24bf144116b484eb2fb369bbb8e7efa6846ee8cafce2261080c9448",
+      "text": "The experimental evidence supports the baseline note that bipartisan coalition cues can reduce affective polarization, with the clearest effects coming through increased out-party warmth rather than changes in anti-democratic spite. [W7237195035] The record complicates a simple coalition-signals story: positive contact plus successful bipartisan legislation shows the strongest reduction in affective polarization, but negative contact with successful cooperation is only weaker/borderline at the between-group level, suggesting the effect is not uniform across cue types. [W7237195035] The null or mixed findings for negative contact paired with unsuccessful cooperation, and the possibility that they reflect general time trends, indicate that some apparent election- or cooperation-related affect shifts may be associational rather than clearly attributable to the treatment itself. [W7237195035]"
     }
   },
-  "last_work": "2026-11-22 · Per-run AI allowance reached. Queue saved. Journal check: archived SCImago 2025 export.",
+  "last_work": "2026-12-02 · Per-run AI allowance reached. Queue saved. Journal check: archived SCImago 2025 export.",
   "runs": [
     {
       "date": "2026-11-21",
@@ -8220,6 +8483,43 @@
           "source": "OpenAlex",
           "status": "Complete",
           "through_date": "2026-11-22"
+        }
+      }
+    },
+    {
+      "date": "2026-12-02",
+      "queries": {
+        "Hostility toward the opposition party": {
+          "from_date": "2025-08-23",
+          "hits": 0,
+          "query_text": "\"hostility toward the opposition party\" AND (causes OR predictors OR drivers OR roots OR origins OR determinants)",
+          "source": "OpenAlex",
+          "status": "Complete",
+          "through_date": "2026-12-02"
+        },
+        "Negative partisanship": {
+          "from_date": "2025-08-23",
+          "hits": 15,
+          "query_text": "\"negative partisanship\" AND (causes OR predictors OR drivers OR roots OR origins OR determinants)",
+          "source": "OpenAlex",
+          "status": "Complete",
+          "through_date": "2026-12-02"
+        },
+        "Partisan animosity": {
+          "from_date": "2025-08-23",
+          "hits": 23,
+          "query_text": "\"partisan animosity\" AND (causes OR predictors OR drivers OR roots OR origins OR determinants)",
+          "source": "OpenAlex",
+          "status": "Complete",
+          "through_date": "2026-12-02"
+        },
+        "Primary": {
+          "from_date": "2025-08-23",
+          "hits": 186,
+          "query_text": "(\"affective polarization\" OR \"affective polarisation\") AND (causes OR predictors OR drivers OR roots OR origins OR determinants)",
+          "source": "OpenAlex",
+          "status": "Complete",
+          "through_date": "2026-12-02"
         }
       }
     }
