@@ -322,7 +322,7 @@
         "authors": [
           "Martin Abel",
           "Andrea Robbett",
-          "Daniel Stone"
+          "Daniel F. Stone"
         ],
         "date": "2025-09-09",
         "doi": "10.3368/jhr.1124-13970r2",
@@ -1678,7 +1678,7 @@
         "source_type": "journal",
         "title": "Unrequited: Zero‐sum asymmetry in the political domain fuels affective polarization",
         "type": "article",
-        "xml": true
+        "xml": false
       },
       "model": "gpt-5.4-mini-2026-03-17",
       "protocol": "1.0",
@@ -2150,7 +2150,7 @@
         "source_type": "repository",
         "title": "The emotional dimension in politics. Cause of polarization in democracies",
         "type": "report",
-        "xml": false
+        "xml": true
       },
       "model": "gpt-5.4-mini-2026-03-17",
       "protocol": "1.0",
@@ -3376,7 +3376,7 @@
         "type": "preprint",
         "xml": false
       },
-      "possible_duplicate": "W7154485339",
+      "possible_duplicate": "W7152512860",
       "queries": [
         "Primary",
         "Negative partisanship"
@@ -3429,7 +3429,7 @@
         "type": "study-registration",
         "xml": false
       },
-      "possible_duplicate": "W7154485339",
+      "possible_duplicate": "W7151878268",
       "queries": [
         "Primary",
         "Negative partisanship"
@@ -3496,7 +3496,7 @@
         "type": "study-registration",
         "xml": false
       },
-      "possible_duplicate": "W7151878268",
+      "possible_duplicate": "W7152512860",
       "queries": [
         "Primary",
         "Negative partisanship"
@@ -4023,7 +4023,7 @@
         "source_type": "repository",
         "title": "Evaluation Without Revision: Rethinking How Psychology Measures Judgmentalism",
         "type": "preprint",
-        "xml": false
+        "xml": true
       },
       "queries": [
         "Primary"
@@ -6183,7 +6183,46 @@
       "queries": [
         "Partisan animosity"
       ],
-      "readings": [],
+      "readings": [
+        {
+          "countries": [
+            "Argentina",
+            "Brazil"
+          ],
+          "design": "Cross-sectional associative",
+          "driver": "Psychological factors",
+          "eligibility": "include",
+          "factor": "Perceived intergroup threat (political and social threats; left-wing people, right-wing people, immigrants, racist people, national identity, rising inequality)",
+          "finding": "Perceived threat was positively associated with greater social distance toward rival-candidate supporters in both countries, but the relevant threat domains differed by camp. Associations were more robust and larger among right-wing supporters in Brazil, while in Argentina the right-vs-left difference did not reach statistical significance. Some left-camp coefficients were weaker or became non-significant after controls.",
+          "hypothesis": "Perceived threat will be positively associated with outgroup distance, with different threat types relevant for different camps; the association should be stronger among right-wing supporters than left-wing supporters.",
+          "instruments": "Quota-sampled online surveys (Spanish/Portuguese); outcome measured by neighbor-comfort social distance toward rival-candidate supporters; threat measured with six 5-point perceived-threat items covering political/social sources and identity/value domains; OLS with post-stratification weights",
+          "locators": "outcome P49, design P47, finding P82",
+          "outcome": "Horizontal",
+          "population": "Online adult survey respondents; voters in the 2022 Brazil runoff and 2023 Argentina runoff",
+          "reason": "Empirical observational article using original survey data from Argentina and Brazil to test whether perceived threats are associated with horizontal affective polarization (social distance toward rival candidate supporters), with an explicit hypothesized direction and subgroup comparisons by ideology. The paper is journal-formatted and provides quantitative results. Causal claims are limited by the authors themselves, so this qualifies as an associative design with explicit process direction, not a causal experiment.",
+          "sample_size": "Initial n=1,506 Argentina and n=1,504 Brazil; effective n=1,050 Argentina and n=1,054 Brazil after excluding non-voters",
+          "supported": false
+        },
+        {
+          "countries": [
+            "Argentina",
+            "Brazil"
+          ],
+          "design": "Cross-sectional associative",
+          "driver": "Psychological factors",
+          "eligibility": "include",
+          "factor": "Perceived intergroup threat",
+          "finding": "Across both countries, perceived threat was associated with greater social distance toward rival candidate supporters, but the relevant threats differed by camp. The relationship was generally stronger and more robust among right-wing supporters; the right-vs-left difference was statistically significant in Brazil but not in Argentina, where the pattern was similar but weaker and not significant.",
+          "hypothesis": "Perceived threat will correlate positively with affective polarization, and the association will be stronger among right-wing supporters than among left-wing supporters; different threat types will map onto different political camps",
+          "instruments": "Social distance item toward out-candidate supporters; six-item perceived threat battery (left-wing people, right-wing people, immigrants, racist people, national identity, rising inequality); OLS models with weights and controls",
+          "locators": "driver P18, design P47, finding P82, finding P82",
+          "outcome": "Horizontal",
+          "population": "Adult online survey respondents in Argentina and Brazil, focused on voters/supporters in the 2022 Brazil and 2023 Argentina presidential runoff contexts",
+          "reason": "Empirical journal article using original survey data from Argentina and Brazil, with an explicit directional hypothesis and observational association between perceived threat and horizontal affective polarization (social distance toward rival candidate supporters).",
+          "sample_size": "Initial N=1,506 Argentina and 1,504 Brazil; effective N=1,050 Argentina and 1,054 Brazil after excluding non-voters",
+          "supported": false
+        }
+      ],
       "screen": {
         "decision": "advance",
         "reason": "Cross-sectional survey study with a clear antecedent-outcome link: perceived threats predict social distance toward political opponents (outgroup animosity)."
@@ -6314,9 +6353,16 @@
         "type": "article",
         "xml": false
       },
+      "model": "gpt-5.4-mini-2026-03-17",
+      "protocol": "1.0",
       "queries": [
         "Negative partisanship"
       ],
+      "screen": {
+        "decision": "advance",
+        "reason": "Empirical study with regression models on affective/negative partisanship and voting behavior; includes a process claim that negative partisanship shaped opinion formation, though the abstract is not fully explicit about affective polarization."
+      },
+      "screen_hash": "e642b81f7df036600d6cd8a3594e28fd1398c07417f94d3a186933c80809bd45",
       "sjr": [
         "Q3",
         "2025"
@@ -6433,9 +6479,16 @@
         "type": "article",
         "xml": false
       },
+      "model": "gpt-5.4-mini-2026-03-17",
+      "protocol": "1.0",
       "queries": [
         "Partisan animosity"
       ],
+      "screen": {
+        "decision": "exclude",
+        "reason": "Focuses on refugee attitudes and network spillovers, not affective polarization toward political outgroups."
+      },
+      "screen_hash": "5ce1d6d40ac293100ccf5c65f2f96334ada8572ec9ba08bade9705c73d2c8ac1",
       "sjr": [
         "Q2",
         "2025"
@@ -7704,7 +7757,7 @@
         "source_type": "repository",
         "title": "Divided Yet Not Disaffected: Affective Polarization, Youth Compromise and the Stability of Democracy",
         "type": "preprint",
-        "xml": false
+        "xml": true
       },
       "queries": [
         "Primary"
@@ -7967,7 +8020,7 @@
           "Ingvild Firman Fjellså",
           "Gisle Andersen"
         ],
-        "date": "2026-11-01",
+        "date": "2026-11-20",
         "doi": "10.1016/j.jenvp.2026.103287",
         "id": "W7237194703",
         "issn": [
@@ -8240,18 +8293,25 @@
         "doi": "10.5281/zenodo.24657940",
         "id": "W7240928559",
         "issn": [],
-        "journal": "Zenodo (CERN European Organization for Nuclear Research)",
+        "journal": "PhilPapers (PhilPapers Foundation)",
         "language": "en",
         "retracted": false,
         "source_type": "repository",
         "title": "TAUGHT TO HATE — The Manufactured Enemy — How Political Hatred Is Taught to Win Power, Why the Good Are Its Preferred Targets, and How a Free People Unlearns It",
-        "type": "preprint",
+        "type": "article",
         "xml": true
       },
+      "model": "gpt-5.4-mini-2026-03-17",
+      "protocol": "1.0",
       "queries": [
         "Primary",
         "Negative partisanship"
-      ]
+      ],
+      "screen": {
+        "decision": "exclude",
+        "reason": "Theory-only/speculative article; the abstract explicitly says the empirical claims are not yet tested and offers a conceptual extension rather than empirical antecedent evidence for affective polarization."
+      },
+      "screen_hash": "8b0093147e700b259ee9953d728dcdda94355f11f4c5def877520aa5bc18a113"
     },
     "W7241599338": {
       "aliases": [
@@ -8285,13 +8345,136 @@
         "reason": "Abstract is a study proposal with planned hypotheses, not empirical results; it is unclear whether it reports completed data on antecedents of affective polarization."
       },
       "screen_hash": "f10b23003168047e2a11045ebd69bd7d9dfbbb8bf8125a8e3fec564b7e103eb9"
+    },
+    "W7241950566": {
+      "aliases": [
+        "W7241950566"
+      ],
+      "first_seen": "2026-12-04",
+      "meta": {
+        "authors": [
+          "Daniil Goncharenko",
+          "Дмитрий Семичев",
+          "Vadim Ustyuzhanin",
+          "Andrey Korotaev"
+        ],
+        "date": "2026-01-01",
+        "doi": "10.2139/ssrn.7731542",
+        "id": "W7241950566",
+        "issn": [
+          "1556-5068"
+        ],
+        "journal": "SSRN Electronic Journal",
+        "language": "en",
+        "retracted": false,
+        "source_type": "repository",
+        "title": "Hate Thy Enemy: Affective Polarization and Revolutionary Violence",
+        "type": "preprint",
+        "xml": false
+      },
+      "queries": [
+        "Primary"
+      ]
+    },
+    "W7241965347": {
+      "aliases": [
+        "W7241965347"
+      ],
+      "first_seen": "2026-12-04",
+      "meta": {
+        "authors": [
+          "Thomas Legein",
+          "David Young",
+          "Lee de-Wit"
+        ],
+        "date": "2026-12-01",
+        "doi": "10.6084/m9.figshare.35180109",
+        "id": "W7241965347",
+        "issn": [],
+        "journal": "Figshare",
+        "language": "en",
+        "retracted": false,
+        "source_type": "repository",
+        "title": "Within-party affective polarization, party factions and party reforms. Antagonistic dynamics within the British Labour and Conservative parties",
+        "type": "article",
+        "xml": false
+      },
+      "possible_duplicate": "W7241995794",
+      "queries": [
+        "Primary"
+      ]
+    },
+    "W7241995794": {
+      "aliases": [
+        "W7241995794"
+      ],
+      "first_seen": "2026-12-04",
+      "meta": {
+        "authors": [
+          "Thomas Legein",
+          "David Young",
+          "Lee de-Wit"
+        ],
+        "date": "2026-12-01",
+        "doi": "10.1080/17457289.2026.2764146",
+        "id": "W7241995794",
+        "issn": [
+          "1368-9886",
+          "1745-7289",
+          "1745-7297"
+        ],
+        "journal": "Journal of Elections Public Opinion and Parties",
+        "language": "en",
+        "retracted": false,
+        "source_type": "journal",
+        "title": "Within-party affective polarization, party factions and party reforms. Antagonistic dynamics within the British Labour and Conservative parties",
+        "type": "article",
+        "xml": false
+      },
+      "possible_duplicate": "W7241965347",
+      "queries": [
+        "Primary"
+      ],
+      "sjr": [
+        "Q1",
+        "2025"
+      ]
+    },
+    "W7242287496": {
+      "aliases": [
+        "W7242287496"
+      ],
+      "first_seen": "2026-12-04",
+      "meta": {
+        "authors": [
+          "Paúl Santiago Freire Sierra",
+          "Sandra Escobar Sánchez",
+          "José Joaquin Peñafiel Galarza",
+          "Galo Raúl Carchi Andía",
+          "Virginia Zambrano Zambrano"
+        ],
+        "date": "2026-12-01",
+        "doi": "10.63792/978-9907-858-05-1",
+        "id": "W7242287496",
+        "issn": [],
+        "journal": "",
+        "language": "en",
+        "retracted": false,
+        "source_type": "",
+        "title": "La batalla por la narrativa: Comunicación estratégica, emociones y poder político: el caso de Brasil (2022–2026)",
+        "type": "book",
+        "xml": false
+      },
+      "queries": [
+        "Primary"
+      ]
     }
   },
   "briefs": {
     "Identity and group processes": {
-      "date": "2026-12-02",
-      "signature": "567f3f46610e87fd600585869f4621802e6ce9e9c10fc2c3e6509d5ad6f1559a",
-      "text": "These records support the baseline note that social network composition matters, but the pattern is not uniformly linear: out-party presence in churches was associated with lower affective polarization at moderate levels in one study, while another found no linear effect and only exploratory quadratic evidence; church attendance itself was weaker and inconsistent. [W7220429136] The records also qualify the baseline by showing that cross-group contact may depend on prior partisan attachment or identity structure: marital conflict was most strongly tied to political identity dissimilarity, with spillover into broader conflict mainly when affective polarization was high. [W7207833964] Both studies are cross-sectional and associative, so they support correlational links between partisan identity/network composition and conflict or polarization, but they do not establish causal effects of cross-party contact. [W7220429136, W7207833964]"
+      "date": "2026-12-04",
+      "signature": "9b9160fb0f30b69de2f3b03dfb0f98fd73193a9e9c01555da0c88a922b1b2633",
+      "text": "These records support the baseline note that partisan identity and social network composition matter together: political identity dissimilarity is the strongest correlate of marital conflict, and church political composition is associated with affective polarization in a non-linear way, with balanced churches linked to the lowest polarization and homogeneous churches to higher polarization. [W7207833964, W7220429136] They also qualify the baseline by showing that the effect of cross-party contact or exposure is not uniformly linear. In the church study, more out-partisans were sometimes associated with lower social distance, but affective polarization showed weak/null linear effects in one study and significant quadratic effects in another, indicating that network composition can matter more than simple contact counts. [W7220429136] The records reinforce but do not causally identify moderation by prior attachment: the marital-conflict study reports that political dissimilarity spills into broader conflict mainly when affective polarization is high, but both studies are cross-sectional and explicitly correlational, so they complicate causal claims about identity or network effects. [W7207833964, W7220429136]"
     },
     "Institutional factors": {
       "date": "2026-12-02",
@@ -8299,7 +8482,7 @@
       "text": "The experimental evidence supports the baseline note that bipartisan coalition cues can reduce affective polarization, with the clearest effects coming through increased out-party warmth rather than changes in anti-democratic spite. [W7237195035] The record complicates a simple coalition-signals story: positive contact plus successful bipartisan legislation shows the strongest reduction in affective polarization, but negative contact with successful cooperation is only weaker/borderline at the between-group level, suggesting the effect is not uniform across cue types. [W7237195035] The null or mixed findings for negative contact paired with unsuccessful cooperation, and the possibility that they reflect general time trends, indicate that some apparent election- or cooperation-related affect shifts may be associational rather than clearly attributable to the treatment itself. [W7237195035]"
     }
   },
-  "last_work": "2026-12-02 · Per-run AI allowance reached. Queue saved. Journal check: archived SCImago 2025 export.",
+  "last_work": "2026-12-04 · Queue processed. Journal check: archived SCImago 2025 export.",
   "runs": [
     {
       "date": "2026-11-21",
@@ -8520,6 +8703,43 @@
           "source": "OpenAlex",
           "status": "Complete",
           "through_date": "2026-12-02"
+        }
+      }
+    },
+    {
+      "date": "2026-12-04",
+      "queries": {
+        "Hostility toward the opposition party": {
+          "from_date": "2025-08-23",
+          "hits": 0,
+          "query_text": "\"hostility toward the opposition party\" AND (causes OR predictors OR drivers OR roots OR origins OR determinants)",
+          "source": "OpenAlex",
+          "status": "Complete",
+          "through_date": "2026-12-04"
+        },
+        "Negative partisanship": {
+          "from_date": "2025-08-23",
+          "hits": 15,
+          "query_text": "\"negative partisanship\" AND (causes OR predictors OR drivers OR roots OR origins OR determinants)",
+          "source": "OpenAlex",
+          "status": "Complete",
+          "through_date": "2026-12-04"
+        },
+        "Partisan animosity": {
+          "from_date": "2025-08-23",
+          "hits": 23,
+          "query_text": "\"partisan animosity\" AND (causes OR predictors OR drivers OR roots OR origins OR determinants)",
+          "source": "OpenAlex",
+          "status": "Complete",
+          "through_date": "2026-12-04"
+        },
+        "Primary": {
+          "from_date": "2025-08-23",
+          "hits": 190,
+          "query_text": "(\"affective polarization\" OR \"affective polarisation\") AND (causes OR predictors OR drivers OR roots OR origins OR determinants)",
+          "source": "OpenAlex",
+          "status": "Complete",
+          "through_date": "2026-12-04"
         }
       }
     }
